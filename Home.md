@@ -11,7 +11,9 @@ Just [click here](https://dsc.gg/cleckzie), select your server, and you're good 
 > Note: You need to have the `Manage Server` permission in order to add Cleckzie. If some commands don't work, it would be most probably because it lacks appropriate permissions.
 
 ## Links
-Invite link: https://dsc.gg/cleckzie <br>
+**Required Permissions Invite Link**: https://discord.com/api/oauth2/authorize?client_id=790269534141284454&permissions=1546775600&redirect_uri=http%3A%2F%2Flocalhost%3A53134&scope=bot <br>
+**Admin Permissions Invite Link (**recommended**): https://dsc.gg/cleckzie
+
 GitHub Repository (source code): https://github.com/spreehertz/cleckzie (You're here!) <br>
 Commands website (temporary): https://spreehertz.github.io/cleckzie
 
