@@ -28,7 +28,7 @@ Do `npm install` on the terminal.
 Now you need to go to the <a href="https://discord.com/developers/applications/">Discord Developer Portal</a>. <br> <br>
 Click on `New Application`<br> <br>
 
-Give the app any name and click on ```Create```. (This is not gonna be the name that will be given to the bot)
+Give the app any name and click on ```Create```. (This is not gonna be the name that will be given to the bot) <br>
 ![image](https://user-images.githubusercontent.com/48062454/114822828-44f3de00-9de0-11eb-9c87-fd00c961e8de.png) <br>
 
 After that, you'll be redirected to another link. <br>
@@ -37,6 +37,12 @@ You'll see all these settings 👇 <br>
 Click on ```Bot```, ```Add Bot``` and you'll see a popup. Just click on ```Yes, Do it!``` ![image](https://user-images.githubusercontent.com/48062454/114972072-5e0d9500-9e9b-11eb-9e8f-354afca4c180.png) <br> <br>
 Next, scroll down till you see ```Privileged Gateway Intents```. Turn both of these on. ![image](https://user-images.githubusercontent.com/48062454/114972161-94e3ab00-9e9b-11eb-8b16-3da3cb322025.png) <br>
 Then, click on ```OAuth2``` in the settings tab. <br> 
+Scroll down a bit till you see this <br>
+![image](https://imgur.com/a/TrCplFy) <br>
+Check for `bot` and `applications.commands`. <br>
+After that, check for `Administrator`. <br>
+![image](https://imgur.com/a/Dnr7Ihi) <br>
+Click on the `Copy` button, open a new tab 
 
 
 
